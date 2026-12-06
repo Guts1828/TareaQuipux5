@@ -1,0 +1,27 @@
+/* Ejercicio 5: el fondo viene de la variable CSS --fondo definida desde el padre (HTML) */
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: var(--fondo, #ffffff);
+  transition: background 0.3s;
+}
+
+h1 {
+  color: tomato;
+  margin: 0;
+}
+
+button {
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+
+.reset {
+  background: #ffe3e3;
+  border: 1px solid #e03131;
+  border-radius: 4px;
+}

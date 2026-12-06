@@ -1,0 +1,29 @@
+<!-- Ejercicio 5: el padre define --fondo y el CSS lo usa -->
+<main class="contenedor" [style.--fondo]="colorFondo">
+  <h1>{{ titulo }}</h1>
+
+  <!-- Ejercicio 2: two-way binding -->
+  <label>
+    Escribe el título:
+    <input [(ngModel)]="titulo" placeholder="Nuevo título" />
+  </label>
+
+  <button (click)="cambiarTitulo()">Cambiar título</button>
+
+  <!-- Ejercicio 5: selector de color -->
+  <label>
+    Color de fondo:
+    <input type="color" [(ngModel)]="colorFondo" />
+  </label>
+
+  <h2>Contador: {{ contador() }}</h2>
+
+  <!-- Padre → hijo con [contador], hijo → padre con (incrementar) -->
+  <app-saludo [contador]="contador()" (incrementar)="recibir($event)"></app-saludo>
+
+  <!-- Ejercicio 4: botón de reset -->
+  <button class="reset" (click)="reset()">Reset</button>
+
+  <!-- Ejercicio 3: lista -->
+  <app-lista [items]="frutas"></app-lista>
+</main>

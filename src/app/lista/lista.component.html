@@ -1,0 +1,8 @@
+<h3>Lista</h3>
+<ul>
+  @for (item of items; track item) {
+    <li>{{ item }}</li>
+  } @empty {
+    <li>No hay elementos</li>
+  }
+</ul>
